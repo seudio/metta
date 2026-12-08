@@ -20,7 +20,7 @@ Metta is a personal build of [Zen Browser](https://github.com/zen-browser/deskto
 
 ### Versions
 
-Metta `1.24.2b` is built on Zen `1.24.2b` and Firefox `160.0`.
+Metta `1.25.1b` is built on Zen `1.25.1b` and Firefox `161.0.1`.
 
 ### Branches
 

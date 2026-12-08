@@ -405,6 +405,9 @@ class nsZenSettingsWindow {
       "open-mods": "paneZenMarketplace",
       "open-more-settings": "paneGeneral",
       "open-privacy-settings": "panePrivacy",
+      "open-search-settings": "paneSearch",
+      "open-passwords-settings": "panePasswordsAutofill",
+      "open-permissions-settings": "panePermissionsData",
       "open-accessibility-settings": "paneAccessibility",
     };
     const actions = {
