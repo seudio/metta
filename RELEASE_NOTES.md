@@ -8,6 +8,29 @@ Zen release they are based on. Downloads are on the
 Every release, and every new feature, gets an entry here. The same text goes in
 the GitHub release and on [seud.io/metta/releases](https://seud.io/metta/releases/).
 
+## Metta 1.25.1b
+
+8 December 2026 · based on Zen 1.25.1b and Firefox 161.0.1
+
+- **Security fix from Firefox 161.0.1.** Mozilla's advisory for this release
+  (MFSA 2026-139) has one fix, CVE-2026-147141, an information leak rated
+  high. It is not reported as being used in attacks. If Metta has been telling
+  you a security fix is missing, this is the build that has it.
+- **System menus and dialogs follow your Mac's language.** The parts of Metta
+  that macOS draws now appear in your system language.
+- **Cmd+T opens the floating address bar again** when an extension provides
+  the new-tab page. Zen took back the change from 1.25b because it replaced
+  the address bar with a new page.
+- Little Metta's hidden helper window no longer shows up on every desktop
+  space, which broke space switching with Stage Manager and tools like yabai.
+- Clicking an email link in a PDF no longer opens Little Metta windows
+  endlessly.
+- Some sites' insecure requests were not being upgraded to HTTPS; they are
+  again.
+- Spaces you are not in are no longer visible to VoiceOver and other
+  assistive technology.
+- Everything else new in Zen 1.25.1b.
+
 ## Metta 1.25b
 
 26 November 2026 · based on Zen 1.25b and Firefox 161.0
