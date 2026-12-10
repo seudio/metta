@@ -8,6 +8,41 @@ Zen release they are based on. Downloads are on the
 Every release, and every new feature, gets an entry here. The same text goes in
 the GitHub release and on [seud.io/metta/releases](https://seud.io/metta/releases/).
 
+## Metta 1.26b
+
+10 December 2026 · based on Zen 1.26b and Firefox 162.0
+
+- **Security fixes from Firefox 162.** Mozilla's advisory for this release
+  (MFSA 2026-136) lists 114 fixes, 61 of them rated high. None is reported as
+  being used in attacks. If Metta has been telling you a security fix is
+  missing, this is the build that has it.
+- **Split views have their own toolbars.** Each pane now shows its address and
+  site information, with a layout menu to move panes, add a split on any side,
+  separate a tab, or switch between stacked and side by side. The toolbars
+  take the color of their page; you can turn that off in Settings.
+- **Lock a space.** Right-click a space and choose Lock Space > Lock This
+  Space to hide its tabs until you confirm it's you with Touch ID or your
+  password. Locked spaces lock again when your Mac sleeps or after 5 minutes
+  of inactivity, and Lock Now locks them at once. One unlock opens every
+  locked space in every window.
+- **Developer Mode.** Pages served from localhost show a toolbar with the full
+  URL and buttons for the Inspector, Web Console and Network Monitor. Turn it
+  off for a site from its site information panel.
+- **Right-clicking text selects the word or link under the pointer**, like
+  other Mac apps, and Use Selection for Find (Cmd+E) is in the Edit menu.
+- Bookmark menus are no longer empty on macOS Tahoe.
+- The floating search bar is no longer laggy.
+- 1Password fills logins in Little Metta again.
+- Little Metta no longer opens with the sidebar that is open in the main
+  window, its address bar can be dragged to move the window, and tabs moved
+  from it into a space are kept by session restore.
+- Muted tabs show a slashed speaker icon.
+- Live Folders no longer show outdated results, and the loading bar no longer
+  reacts to tabs loading in the background.
+- Address bar results no longer cover the address bar in full screen when the
+  menu bar is shown.
+- Everything else new in Zen 1.26b.
+
 ## Metta 1.25.1b
 
 8 December 2026 · based on Zen 1.25.1b and Firefox 161.0.1

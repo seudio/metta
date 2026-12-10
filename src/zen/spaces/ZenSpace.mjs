@@ -177,6 +177,9 @@ export class nsZenWorkspace extends MozXULElement {
     this.scrollbox.addEventListener("wheel", this, true);
     this.scrollbox.addEventListener("underflow", this);
     this.scrollbox.addEventListener("overflow", this);
+    gZenWorkspaces._swipeManager?.attachWorkspaceSwipeGestures(
+      this.scrollbox.shadowRoot
+    );
 
     const indicatorName = this.indicator.querySelector(
       ".zen-current-workspace-indicator-name"
@@ -349,6 +352,21 @@ export class nsZenWorkspace extends MozXULElement {
     }
     this.inert = !value;
     this.#updateOverflow();
+  }
+
+  get locked() {
+    return this.hasAttribute("locked");
+  }
+
+  set locked(value) {
+    value = !!value;
+    if (this.locked === value) {
+      return;
+    }
+    this.toggleAttribute("locked", value);
+    if (this.scrollbox) {
+      this.scrollbox.inert = value;
+    }
   }
 
   get hasPinnedTabs() {
