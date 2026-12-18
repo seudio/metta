@@ -11,8 +11,8 @@ tab-context-zen-reset-pinned-tab =
            *[false] Athshocraigh an Cluaisín Priontáilte
         }
     .accesskey = R
-tab-context-zen-add-essential = 
-    .label = Cuir leis na Bunriachtanais
+tab-context-zen-move-to-essentials = 
+    .label = Bunriachtanais
     .accesskey = E
 tab-context-zen-add-essential-badge = { $num } / { $max } sliotán líonta
 tab-context-zen-remove-essential = 
@@ -31,6 +31,12 @@ tab-context-zen-replace-pinned-url-with-current =
 tab-context-zen-edit-pinned-url = 
     .label = Cuir in eagar…
     .accesskey = E
+tab-context-zen-pinned-url-description = 
+    .label =
+        { $isEssential ->
+            [true] Má athshocraítear an bunriachtanach, cuirtear ar ais chuig an leathanach seo é.
+           *[false] Má athshocraítear an cluaisín, cuirtear ar ais chuig an leathanach seo é.
+        }
 tab-context-zen-edit-title = 
     .label = Athraigh Lipéad...
 tab-context-zen-edit-icon = 
@@ -89,6 +95,17 @@ zen-icons-picker-svg =
 zen-emojis-picker-search = 
     .placeholder = Cuardaigh emojis
 urlbar-search-mode-zen_actions = Gníomhartha
+# Shown at the end of the address bar, next to the name of the key that starts
+# a search on the website.
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+zen-site-search-hint = Cuardaigh { $name }
+zen-site-search-hint-key = Press Tab
+zen-site-search-hint-key-or-space = Press Tab or Space
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+#   $query (String) - What the user typed.
+zen-site-search-result = Cuardaigh “{ $query }” i { $name }
 zen-site-data-settings = Socruithe
 zen-generic-manage = Bainistigh
 zen-generic-more = Tuilleadh
@@ -129,8 +146,33 @@ zen-browser-toolbar-url =
 zen-browser-toolbar-input = 
     .aria-label = Seoladh
     .placeholder = Cuir isteach seoladh
+zen-browser-toolbar-portrait = 
+    .tooltiptext = Gabh i Mód Portráide
 zen-browser-toolbar-screenshot = 
     .tooltiptext = Tóg seat scáileáin
+zen-browser-toolbar-capture = 
+    .aria-label = Gabháil portráide
+zen-browser-toolbar-capture-plain = 
+    .tooltiptext = Cúlra simplí
+zen-browser-toolbar-capture-hue = 
+    .aria-label = Dath an chúlra
+zen-browser-toolbar-capture-desktop = 
+    .tooltiptext = Cúlra an deisce
+zen-browser-toolbar-capture-copy = 
+    .label = Gabh i Mód Portráide
+zen-browser-toolbar-capture-copied-toast = Cóipeáladh an ghabháil scáileáin chuig an ngearrthaisce!
+zen-browser-toolbar-menu-copy-url = 
+    .label = Cóipeáil an URL
+    .accesskey = C
+zen-browser-toolbar-menu-manage-extensions = 
+    .label = Bainistigh Síneacháin…
+    .accesskey = M
+zen-browser-toolbar-menu-show-full-url = 
+    .label = Taispeáin an URL iomlán
+    .accesskey = S
+zen-browser-toolbar-menu-hide-full-url = 
+    .label = Folaigh an URL iomlán
+    .accesskey = U
 zen-browser-toolbar-console = 
     .tooltiptext = Oscail Consól Gréasáin
 zen-browser-toolbar-network = 
@@ -154,6 +196,10 @@ zen-site-data-setting-developer-mode = Mód Forbróra
 
 zen-site-data-panel-feature-callout-title = Baile nua do bhreiseáin, ceadanna agus tuilleadh
 zen-site-data-panel-feature-callout-subtitle = Cliceáil an deilbhín chun socruithe suímh a bhainistiú, faisnéis slándála a fheiceáil, rochtain a fháil ar shínteáin, agus gníomhartha coitianta a dhéanamh.
+zen-developer-mode-callout-title = Tá Mód Forbróra gníomhach don suíomh seo
+zen-developer-mode-callout-subtitle = Faigheann suíomhanna áitiúla an barra uirlisí seo. Is féidir leat é a mhúchadh d’aon suíomh trí phainéal eolais an tsuímh sin.
+zen-developer-mode-callout-disable = Múch don suíomh seo
+zen-developer-mode-callout-keep = Fág ar siúl é
 zen-open-link-in-glance = 
     .label = Oscail an Nasc i Glance
     .accesskey = G

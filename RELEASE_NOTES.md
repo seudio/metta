@@ -8,6 +8,33 @@ Zen release they are based on. Downloads are on the
 Every release, and every new feature, gets an entry here. The same text goes in
 the GitHub release and on [seud.io/metta/releases](https://seud.io/metta/releases/).
 
+## Metta 1.27b
+
+18 December 2026 · based on Zen 1.27b and Firefox 162.0.1
+
+- **Security fix from Firefox 162.0.1.** Mozilla's advisory for this release
+  (MFSA 2026-142) fixes one high-rated memory-safety bug in page layout
+  (CVE-2026-151049). Mozilla does not report it being used in attacks. If
+  Metta has been telling you a security fix is missing, this is the build
+  that has it.
+- **Tab previews for more sites.** Hovering a pinned Google Calendar, Gmail,
+  Notion or Figma tab shows your upcoming events, recent mail, pages or
+  files. Each can be turned off from the preview's menu.
+- **Split views can go in Essentials**, and a new folder made from an
+  Essential split view stays out of Essentials.
+- **Pin to Folder** is in the command bar, and Rename Tab can be given a
+  keyboard shortcut in Settings > Keyboard Shortcuts.
+- Nested split panes can change orientation, and a new split from a tab that
+  was split before makes a proper split group.
+- Pane toolbars keep their page's tint after going back or forward, and with
+  pages that use modern CSS colors.
+- The Library shows folder names when the sidebar is collapsed and refreshes
+  finished downloads when it opens.
+- Pinned tab and folder order is kept when importing spaces, and pinning or
+  unpinning a tab animates across an empty or collapsed section.
+- Tooltips no longer hold the compact sidebar open, and the Bookmarks sidebar
+  stays put when entering Split View.
+
 ## Metta 1.26b
 
 10 December 2026 · based on Zen 1.26b and Firefox 162.0

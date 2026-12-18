@@ -8,11 +8,11 @@ tab-context-zen-reset-pinned-tab =
     .label =
         { $isEssential ->
             [true] 重置常驻标签页
-           *[false] 重置标签页
+           *[false] 重置固定标签页
         }
     .accesskey = R
-tab-context-zen-add-essential = 
-    .label = 添加到常驻标签页
+tab-context-zen-move-to-essentials = 
+    .label = 常驻标签页
     .accesskey = E
 tab-context-zen-add-essential-badge = { $num } / { $max }
 tab-context-zen-remove-essential = 
@@ -26,11 +26,17 @@ tab-context-zen-edit-pinned-page =
         }
     .accesskey = P
 tab-context-zen-replace-pinned-url-with-current = 
-    .label = 替换为当前 URL
+    .label = 替换为当前网址
     .accesskey = C
 tab-context-zen-edit-pinned-url = 
     .label = 编辑…
     .accesskey = E
+tab-context-zen-pinned-url-description = 
+    .label =
+        { $isEssential ->
+            [true] 常驻标签页被重置时返回此页面。
+           *[false] 标签页被重置时返回此页面。
+        }
 tab-context-zen-edit-title = 
     .label = 更改标签…
 tab-context-zen-edit-icon = 
@@ -58,10 +64,10 @@ zen-general-cancel-label =
 zen-general-confirm = 
     .label = 确认
 zen-pinned-tab-replaced = 固定标签页的网址已更新为当前页面网址！
-zen-pinned-tab-url-edited = 固定标签页的 URL 已更新！
-zen-pinned-tab-url-invalid = URL 无效。
-zen-pinned-tab-edit-url-title = 编辑固定 URL
-zen-pinned-tab-edit-url-label = 请输入此固定标签页应指向的 URL：
+zen-pinned-tab-url-edited = 固定标签页的网址已更新！
+zen-pinned-tab-url-invalid = 网址无效。
+zen-pinned-tab-edit-url-title = 编辑固定标签页
+zen-pinned-tab-edit-url-label = 请输入此固定标签页应指向的网址：
 zen-tabs-renamed = 标签页重命名成功！
 zen-background-tab-opened-toast = 新的后台标签页已打开 ！
 zen-zoom-changed-toast = { NUMBER($percentage, style: "percent") }
@@ -71,8 +77,8 @@ zen-shortcut-blocked-toast = 再按一次 <span>{ $shortcut }</span> 以{ $actio
 zen-shortcut-blocked-toast-default-action = 在 { -brand-short-name } 中使用该快捷键
 zen-sidebar-drag-collapsed-toast = 侧边栏已隐藏！按 <span>{ $shortcut }</span> 即可重新显示侧边栏。
 zen-toggle-compact-mode-button = 
-    .label = 简洁模式
-    .tooltiptext = 切换简洁模式
+    .label = 紧凑模式
+    .tooltiptext = 切换紧凑模式
 
 # note: Do not translate the "<br/>" tags in the following string
 
@@ -87,6 +93,17 @@ zen-icons-picker-svg =
 zen-emojis-picker-search = 
     .placeholder = 搜索表情符号
 urlbar-search-mode-zen_actions = 操作
+# Shown at the end of the address bar, next to the name of the key that starts
+# a search on the website.
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+zen-site-search-hint = 在 { $name } 上搜索
+zen-site-search-hint-key = 按下 Tab 键
+zen-site-search-hint-key-or-space = 按下 Tab 键或 Space 键
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+#   $query (String) - What the user typed.
+zen-site-search-result = 在 { $name } 上搜索 “{ $query }”
 zen-site-data-settings = 设置
 zen-generic-manage = 管理
 zen-generic-more = 更多
@@ -113,7 +130,7 @@ zen-site-data-site-settings =
 zen-site-data-header-share = 
     .tooltiptext = 分享此页面
 zen-site-data-header-boost = 
-    .tooltiptext = 创建 Boost
+    .tooltiptext = 新建 Boost
 zen-site-data-header-reader-mode = 
     .tooltiptext = 进入阅读模式
 zen-site-data-header-screenshot = 
@@ -127,8 +144,33 @@ zen-browser-toolbar-url =
 zen-browser-toolbar-input = 
     .aria-label = 地址
     .placeholder = 输入地址
+zen-browser-toolbar-portrait = 
+    .tooltiptext = 以画框模式截图
 zen-browser-toolbar-screenshot = 
     .tooltiptext = 截图
+zen-browser-toolbar-capture = 
+    .aria-label = 画框截图
+zen-browser-toolbar-capture-plain = 
+    .tooltiptext = 纯色背景
+zen-browser-toolbar-capture-hue = 
+    .aria-label = 背景颜色
+zen-browser-toolbar-capture-desktop = 
+    .tooltiptext = 桌面背景
+zen-browser-toolbar-capture-copy = 
+    .label = 以画框模式截图
+zen-browser-toolbar-capture-copied-toast = 屏幕截图已复制到剪贴板！
+zen-browser-toolbar-menu-copy-url = 
+    .label = 复制网址
+    .accesskey = C
+zen-browser-toolbar-menu-manage-extensions = 
+    .label = 管理扩展…
+    .accesskey = M
+zen-browser-toolbar-menu-show-full-url = 
+    .label = 显示完整网址
+    .accesskey = S
+zen-browser-toolbar-menu-hide-full-url = 
+    .label = 隐藏完整网址
+    .accesskey = U
 zen-browser-toolbar-console = 
     .tooltiptext = 打开 Web 控制台
 zen-browser-toolbar-network = 
@@ -144,7 +186,7 @@ zen-browser-toolbar-layout =
 zen-browser-toolbar-unsplit = 
     .tooltiptext = 关闭标签页
 zen-urlbar-copy-url-button = 
-    .tooltiptext = 复制链接
+    .tooltiptext = 复制网址
 zen-site-data-setting-site-protection = 跟踪保护
 zen-site-data-setting-developer-mode = 开发者模式
 
@@ -152,6 +194,10 @@ zen-site-data-setting-developer-mode = 开发者模式
 
 zen-site-data-panel-feature-callout-title = 附加组件、权限和各种功能的一站式界面
 zen-site-data-panel-feature-callout-subtitle = 点击图标以管理站点设置、查看安全信息、访问扩展，还可执行各种操作。
+zen-developer-mode-callout-title = 已为此网站开启开发者模式
+zen-developer-mode-callout-subtitle = 本地网站会显示此工具栏，您可以在网站信息面板中将其关闭。
+zen-developer-mode-callout-disable = 为此网站关闭
+zen-developer-mode-callout-keep = 保持开启
 zen-open-link-in-glance = 
     .label = 在浮窗预览中打开链接
     .accesskey = G

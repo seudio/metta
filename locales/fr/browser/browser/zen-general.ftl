@@ -11,8 +11,8 @@ tab-context-zen-reset-pinned-tab =
            *[false] Réinitialiser l'onglet épinglé
         }
     .accesskey = R
-tab-context-zen-add-essential = 
-    .label = Ajouter aux Essentials
+tab-context-zen-move-to-essentials = 
+    .label = Essentials
     .accesskey = E
 tab-context-zen-add-essential-badge = { $num } / { $max }
 tab-context-zen-remove-essential = 
@@ -31,6 +31,12 @@ tab-context-zen-replace-pinned-url-with-current =
 tab-context-zen-edit-pinned-url = 
     .label = Modifier…
     .accesskey = E
+tab-context-zen-pinned-url-description = 
+    .label =
+        { $isEssential ->
+            [true] La réinitialisation de l'Essential le renvoie à cette page.
+           *[false] La réinitialisation de l'onglet le renvoie à cette page.
+        }
 tab-context-zen-edit-title = 
     .label = Changer le libellé...
 tab-context-zen-edit-icon = 
@@ -89,6 +95,17 @@ zen-icons-picker-svg =
 zen-emojis-picker-search = 
     .placeholder = Rechercher des émojis
 urlbar-search-mode-zen_actions = Actions
+# Shown at the end of the address bar, next to the name of the key that starts
+# a search on the website.
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+zen-site-search-hint = Rechercher { $name}
+zen-site-search-hint-key = Appuyez sur Tab
+zen-site-search-hint-key-or-space = Appuyez sur Tab ou Espace
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+#   $query (String) - What the user typed.
+zen-site-search-result = Recherche { $name } pour « { $query } »
 zen-site-data-settings = Paramètres
 zen-generic-manage = Gérer
 zen-generic-more = Plus
@@ -129,8 +146,33 @@ zen-browser-toolbar-url =
 zen-browser-toolbar-input = 
     .aria-label = Adresse
     .placeholder = Entrez une adresse
+zen-browser-toolbar-portrait = 
+    .tooltiptext = Capturer en mode portrait
 zen-browser-toolbar-screenshot = 
     .tooltiptext = Prendre une capture d'écran
+zen-browser-toolbar-capture = 
+    .aria-label = Capture de portrait
+zen-browser-toolbar-capture-plain = 
+    .tooltiptext = Arrière-plan uni
+zen-browser-toolbar-capture-hue = 
+    .aria-label = Couleur d'arrière-plan
+zen-browser-toolbar-capture-desktop = 
+    .tooltiptext = Arrière-plan du bureau
+zen-browser-toolbar-capture-copy = 
+    .label = Capturer en mode portrait
+zen-browser-toolbar-capture-copied-toast = Capture d'écran copiée dans le presse-papiers !
+zen-browser-toolbar-menu-copy-url = 
+    .label = Copier l'URL
+    .accesskey = C
+zen-browser-toolbar-menu-manage-extensions = 
+    .label = Gérer les extensions…
+    .accesskey = M
+zen-browser-toolbar-menu-show-full-url = 
+    .label = Afficher l'URL complète
+    .accesskey = S
+zen-browser-toolbar-menu-hide-full-url = 
+    .label = Masquer l'URL complète
+    .accesskey = U
 zen-browser-toolbar-console = 
     .tooltiptext = Ouvrir la console Web
 zen-browser-toolbar-network = 
@@ -154,6 +196,10 @@ zen-site-data-setting-developer-mode = Mode Développeur
 
 zen-site-data-panel-feature-callout-title = Un nouvel endroit pour vos extensions, permissions et plus encore
 zen-site-data-panel-feature-callout-subtitle = Cliquez sur l'icône pour gérer les paramètres du site, afficher les infos de sécurité, accéder aux extensions et effectuer d'autres actions.
+zen-developer-mode-callout-title = Le mode développeur est activé pour ce site
+zen-developer-mode-callout-subtitle = Les sites locaux obtiennent cette barre d'outils. Vous pouvez la désactiver pour n'importe quel site à partir du panneau d'information de son site.
+zen-developer-mode-callout-disable = Désactiver pour ce site
+zen-developer-mode-callout-keep = Le garder activé
 zen-open-link-in-glance = 
     .label = Ouvrir le lien dans Glance
     .accesskey = G

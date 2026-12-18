@@ -11,8 +11,8 @@ tab-context-zen-reset-pinned-tab =
            *[false] Återställ fäst flik
         }
     .accesskey = R
-tab-context-zen-add-essential = 
-    .label = Lägg till Essentials
+tab-context-zen-move-to-essentials = 
+    .label = Essentials
     .accesskey = E
 tab-context-zen-add-essential-badge = { $num } / { $max } platser fyllda
 tab-context-zen-remove-essential = 
@@ -31,6 +31,12 @@ tab-context-zen-replace-pinned-url-with-current =
 tab-context-zen-edit-pinned-url = 
     .label = Redigera…
     .accesskey = E
+tab-context-zen-pinned-url-description = 
+    .label =
+        { $isEssential ->
+            [true] Återställning av Essential returnerar den till denna sida.
+           *[false] Återställning av fliken returnerar den till den här sidan.
+        }
 tab-context-zen-edit-title = 
     .label = Ändra etikett…
 tab-context-zen-edit-icon = 
@@ -89,6 +95,17 @@ zen-icons-picker-svg =
 zen-emojis-picker-search = 
     .placeholder = Sök emojis
 urlbar-search-mode-zen_actions = Åtgärder
+# Shown at the end of the address bar, next to the name of the key that starts
+# a search on the website.
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+zen-site-search-hint = Sök { $name}
+zen-site-search-hint-key = Press Tab
+zen-site-search-hint-key-or-space = Press Tab or Space
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+#   $query (String) - What the user typed.
+zen-site-search-result = Sök { $name } efter ”{ $query}”
 zen-site-data-settings = Inställningar
 zen-generic-manage = Hantera
 zen-generic-more = Mer
@@ -129,8 +146,33 @@ zen-browser-toolbar-url =
 zen-browser-toolbar-input = 
     .aria-label = Adress
     .placeholder = Ange en adress
+zen-browser-toolbar-portrait = 
+    .tooltiptext = Fånga i porträttläge
 zen-browser-toolbar-screenshot = 
     .tooltiptext = Ta en skärmdump
+zen-browser-toolbar-capture = 
+    .aria-label = Porträttfångst
+zen-browser-toolbar-capture-plain = 
+    .tooltiptext = Enfärgad bakgrund
+zen-browser-toolbar-capture-hue = 
+    .aria-label = Bakgrundsfärg
+zen-browser-toolbar-capture-desktop = 
+    .tooltiptext = Skrivbordsbakgrund
+zen-browser-toolbar-capture-copy = 
+    .label = Fånga i porträttläge
+zen-browser-toolbar-capture-copied-toast = Skärmbild kopierad till urklipp!
+zen-browser-toolbar-menu-copy-url = 
+    .label = Kopiera URL
+    .accesskey = C
+zen-browser-toolbar-menu-manage-extensions = 
+    .label = Hantera tillägg…
+    .accesskey = M
+zen-browser-toolbar-menu-show-full-url = 
+    .label = Visa fullständig URL
+    .accesskey = S
+zen-browser-toolbar-menu-hide-full-url = 
+    .label = Dölj fullständig URL
+    .accesskey = U
 zen-browser-toolbar-console = 
     .tooltiptext = Öppna webbkonsol
 zen-browser-toolbar-network = 
@@ -154,6 +196,10 @@ zen-site-data-setting-developer-mode = Utvecklarläge
 
 zen-site-data-panel-feature-callout-title = Ett nytt hem för tillägg, behörigheter och mer
 zen-site-data-panel-feature-callout-subtitle = Klicka på ikonen för att hantera webbplatsinställningar, visa säkerhetsinformation, öppna tillägg och utföra vanliga åtgärder.
+zen-developer-mode-callout-title = Utvecklarläget är på den här webbplatsen
+zen-developer-mode-callout-subtitle = Lokala webbplatser får det här verktygsfältet. Du kan stänga av det för alla webbplatser från dess webbplats informationspanel.
+zen-developer-mode-callout-disable = Stäng av för den här webbplatsen
+zen-developer-mode-callout-keep = Behåll det på
 zen-open-link-in-glance = 
     .label = Öppna länk i Glance
     .accesskey = G

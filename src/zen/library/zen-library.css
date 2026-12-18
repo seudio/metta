@@ -1414,7 +1414,8 @@ zen-library-archive-section .zen-library-archive-space::before {
     & tab,
     & zen-folder,
     & .tab-group-label-container {
-      width: 100% !important;
+      align-self: stretch;
+      width: auto !important;
     }
   }
 

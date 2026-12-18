@@ -11,8 +11,8 @@ tab-context-zen-reset-pinned-tab =
            *[false] Restablecer pestaña fijada
         }
     .accesskey = R
-tab-context-zen-add-essential = 
-    .label = Añadir a esenciales
+tab-context-zen-move-to-essentials = 
+    .label = Esenciales
     .accesskey = E
 tab-context-zen-add-essential-badge = { $num } / { $max } huecos llenos
 tab-context-zen-remove-essential = 
@@ -31,6 +31,12 @@ tab-context-zen-replace-pinned-url-with-current =
 tab-context-zen-edit-pinned-url = 
     .label = Editar…
     .accesskey = E
+tab-context-zen-pinned-url-description = 
+    .label =
+        { $isEssential ->
+            [true] Al restablecer el esencial, lo devuelve a esta página.
+           *[false] Al restablecer la pestaña, la devuelve a esta página.
+        }
 tab-context-zen-edit-title = 
     .label = Cambiar etiqueta...
 tab-context-zen-edit-icon = 
@@ -89,8 +95,19 @@ zen-icons-picker-svg =
 zen-emojis-picker-search = 
     .placeholder = Buscar emojis
 urlbar-search-mode-zen_actions = Acciones
+# Shown at the end of the address bar, next to the name of the key that starts
+# a search on the website.
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+zen-site-search-hint = Búsqueda de { $name }
+zen-site-search-hint-key = Pulsar Tab
+zen-site-search-hint-key-or-space = Pulsar Tab o Espacio
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+#   $query (String) - What the user typed.
+zen-site-search-result = Buscar “{ $query }” en { $name }
 zen-site-data-settings = Ajustes
-zen-generic-manage = Administrar
+zen-generic-manage = Gestionar
 zen-generic-more = Más
 zen-generic-next = Siguiente
 zen-essentials-promo-label = Añadir a esenciales
@@ -107,7 +124,7 @@ zen-site-data-security-info-secure =
 zen-site-data-security-info-not-secure = 
     .label = No seguro
 zen-site-data-manage-addons = 
-    .label = Administrar extensiones
+    .label = Gestionar extensiones
 zen-site-data-get-addons = 
     .label = Añadir extensión
 zen-site-data-site-settings = 
@@ -129,8 +146,33 @@ zen-browser-toolbar-url =
 zen-browser-toolbar-input = 
     .aria-label = Dirección
     .placeholder = Introduzca una dirección
+zen-browser-toolbar-portrait = 
+    .tooltiptext = Capturar en modo vertical
 zen-browser-toolbar-screenshot = 
     .tooltiptext = Tomar una captura de pantalla
+zen-browser-toolbar-capture = 
+    .aria-label = Captura vertical
+zen-browser-toolbar-capture-plain = 
+    .tooltiptext = Fondo liso
+zen-browser-toolbar-capture-hue = 
+    .aria-label = Color de fondo
+zen-browser-toolbar-capture-desktop = 
+    .tooltiptext = Fondo de escritorio
+zen-browser-toolbar-capture-copy = 
+    .label = Capturar en modo vertical
+zen-browser-toolbar-capture-copied-toast = ¡Captura de pantalla copiada al portapapeles!
+zen-browser-toolbar-menu-copy-url = 
+    .label = Copiar URL
+    .accesskey = C
+zen-browser-toolbar-menu-manage-extensions = 
+    .label = Gestionar extensiones…
+    .accesskey = M
+zen-browser-toolbar-menu-show-full-url = 
+    .label = Mostrar URL completa
+    .accesskey = S
+zen-browser-toolbar-menu-hide-full-url = 
+    .label = Ocultar URL completa
+    .accesskey = U
 zen-browser-toolbar-console = 
     .tooltiptext = Abrir consola web
 zen-browser-toolbar-network = 
@@ -154,6 +196,10 @@ zen-site-data-setting-developer-mode = Modo desarrollador
 
 zen-site-data-panel-feature-callout-title = Un nuevo hogar para complementos, permisos y más
 zen-site-data-panel-feature-callout-subtitle = Haga clic en el icono para administrar la configuración del sitio, ver información de seguridad, acceder a extensiones, y realizar acciones comunes.
+zen-developer-mode-callout-title = Modo desarrollador activado para este sitio
+zen-developer-mode-callout-subtitle = Los sitios locales obtienen esta barra de herramientas. Puede desactivarla para cualquier sitio desde su panel de información del sitio.
+zen-developer-mode-callout-disable = Desactivar para este sitio
+zen-developer-mode-callout-keep = Mantenerlo activado
 zen-open-link-in-glance = 
     .label = Abrir enlace en Glance
     .accesskey = G

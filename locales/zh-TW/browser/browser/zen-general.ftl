@@ -7,21 +7,21 @@ unified-extensions-description = 擴充功能可為 { -brand-short-name } 帶來
 tab-context-zen-reset-pinned-tab = 
     .label =
         { $isEssential ->
-            [true] 重置Essentials
+            [true] 重置Essential分頁
            *[false] 重置釘選分頁
         }
     .accesskey = R
-tab-context-zen-add-essential = 
-    .label = 新增至 Essentials
+tab-context-zen-move-to-essentials = 
+    .label = Essential分頁
     .accesskey = E
 tab-context-zen-add-essential-badge = { $num } / { $max }
 tab-context-zen-remove-essential = 
-    .label = 從 Essentials 中移除
+    .label = 還原成一般分頁
     .accesskey = R
 tab-context-zen-edit-pinned-page = 
     .label =
         { $isEssential ->
-            [true] 修改 Essential 的網址
+            [true] 修改 Essential分頁的網址
            *[false] 修改釘選分頁的網址
         }
     .accesskey = P
@@ -31,6 +31,12 @@ tab-context-zen-replace-pinned-url-with-current =
 tab-context-zen-edit-pinned-url = 
     .label = 修改為…
     .accesskey = E
+tab-context-zen-pinned-url-description = 
+    .label =
+        { $isEssential ->
+            [true] 重置Essential分頁將使其回到此頁面
+           *[false] 重置分頁將使其回到此頁面
+        }
 tab-context-zen-edit-title = 
     .label = 重新命名
 tab-context-zen-edit-icon = 
@@ -87,6 +93,17 @@ zen-icons-picker-svg =
 zen-emojis-picker-search = 
     .placeholder = 搜尋emoji
 urlbar-search-mode-zen_actions = 操作
+# Shown at the end of the address bar, next to the name of the key that starts
+# a search on the website.
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+zen-site-search-hint = 搜尋{ $name }
+zen-site-search-hint-key = Press Tab
+zen-site-search-hint-key-or-space = Press Tab or Space
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+#   $query (String) - What the user typed.
+zen-site-search-result = 以 “{ $query }” 搜尋{ $name }
 zen-site-data-settings = 設定
 zen-generic-manage = 管理
 zen-generic-more = 更多
@@ -127,8 +144,33 @@ zen-browser-toolbar-url =
 zen-browser-toolbar-input = 
     .aria-label = 位址
     .placeholder = 輸入位址
+zen-browser-toolbar-portrait = 
+    .tooltiptext = 擷取畫面為畫框風格
 zen-browser-toolbar-screenshot = 
     .tooltiptext = 拍攝畫面擷圖
+zen-browser-toolbar-capture = 
+    .aria-label = 畫框風格擷取
+zen-browser-toolbar-capture-plain = 
+    .tooltiptext = 素色背景
+zen-browser-toolbar-capture-hue = 
+    .aria-label = 背景色彩
+zen-browser-toolbar-capture-desktop = 
+    .tooltiptext = 系統桌面背景
+zen-browser-toolbar-capture-copy = 
+    .label = 擷取畫面為畫框風格
+zen-browser-toolbar-capture-copied-toast = 已複製擷圖於剪貼簿！
+zen-browser-toolbar-menu-copy-url = 
+    .label = 複製網址
+    .accesskey = C
+zen-browser-toolbar-menu-manage-extensions = 
+    .label = 管理擴充套件
+    .accesskey = M
+zen-browser-toolbar-menu-show-full-url = 
+    .label = 顯示完整網址
+    .accesskey = S
+zen-browser-toolbar-menu-hide-full-url = 
+    .label = 隱藏網址
+    .accesskey = U
 zen-browser-toolbar-console = 
     .tooltiptext = 開啟網頁主控台
 zen-browser-toolbar-network = 
@@ -152,6 +194,10 @@ zen-site-data-setting-developer-mode = 開發者模式
 
 zen-site-data-panel-feature-callout-title = 擴充套件、權限管理與其他功能的新家
 zen-site-data-panel-feature-callout-subtitle = 按這個圖示來管理網站設定、查看安全性資訊、存取擴充套件與執行基本動作。
+zen-developer-mode-callout-title = 已對此網站啟用開發者模式
+zen-developer-mode-callout-subtitle = 此工作列會在出現於本地網站。您可以在頁面資訊面版決定是否要關閉此工作列。
+zen-developer-mode-callout-disable = 在此網站關閉
+zen-developer-mode-callout-keep = 保持開啟
 zen-open-link-in-glance = 
     .label = 在 Glance 內開啟連結
     .accesskey = G

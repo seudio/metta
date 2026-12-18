@@ -11,9 +11,9 @@ tab-context-zen-reset-pinned-tab =
            *[false] Sabitlenmiş sekmeyi sıfırla
         }
     .accesskey = R
-tab-context-zen-add-essential = 
-    .label = Temel sekmelere ekle
-    .accesskey = E
+tab-context-zen-move-to-essentials = 
+    .label = Temel sekmeler
+    .accesskey = T
 tab-context-zen-add-essential-badge = { $num } / { $max }
 tab-context-zen-remove-essential = 
     .label = Temel sekmelerden kaldır
@@ -24,13 +24,19 @@ tab-context-zen-edit-pinned-page =
             [true] Temel sekme adresini düzenle
            *[false] Sabitlenmiş sekme adresini düzenle
         }
-    .accesskey = P
+    .accesskey = S
 tab-context-zen-replace-pinned-url-with-current = 
     .label = Mevcut adresle değiştir
-    .accesskey = C
+    .accesskey = M
 tab-context-zen-edit-pinned-url = 
     .label = Düzenle…
-    .accesskey = E
+    .accesskey = D
+tab-context-zen-pinned-url-description = 
+    .label =
+        { $isEssential ->
+            [true] Temel sekmeyi sıfırlamak onu bu sayfaya döndürür.
+           *[false] Sekmeyi sıfırlamak onu bu sayfaya döndürür.
+        }
 tab-context-zen-edit-title = 
     .label = Etiketi değiştir…
 tab-context-zen-edit-icon = 
@@ -89,6 +95,17 @@ zen-icons-picker-svg =
 zen-emojis-picker-search = 
     .placeholder = Emojilerde ara
 urlbar-search-mode-zen_actions = Eylemler
+# Shown at the end of the address bar, next to the name of the key that starts
+# a search on the website.
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+zen-site-search-hint = { $name } içinde ara
+zen-site-search-hint-key = Tab tuşuna bas
+zen-site-search-hint-key-or-space = Tab veya boşluk tuşuna bas
+# Variables:
+#   $name (String) - The name of the website, e.g. "YouTube".
+#   $query (String) - What the user typed.
+zen-site-search-result = { $name } içinde “{ $query }” araması yap
 zen-site-data-settings = Ayarlar
 zen-generic-manage = Yönet
 zen-generic-more = Daha
@@ -129,8 +146,33 @@ zen-browser-toolbar-url =
 zen-browser-toolbar-input = 
     .aria-label = Adres
     .placeholder = Bir adres girin
+zen-browser-toolbar-portrait = 
+    .tooltiptext = Dikey modda yakala
 zen-browser-toolbar-screenshot = 
     .tooltiptext = Ekran görüntüsü al
+zen-browser-toolbar-capture = 
+    .aria-label = Dikey yakalama
+zen-browser-toolbar-capture-plain = 
+    .tooltiptext = Düz arka plan
+zen-browser-toolbar-capture-hue = 
+    .aria-label = Arka plan rengi
+zen-browser-toolbar-capture-desktop = 
+    .tooltiptext = Masaüstü arka planı
+zen-browser-toolbar-capture-copy = 
+    .label = Dikey modda yakala
+zen-browser-toolbar-capture-copied-toast = Ekran görüntüsü panoya kopyalandı!
+zen-browser-toolbar-menu-copy-url = 
+    .label = URL'yi kopyala
+    .accesskey = K
+zen-browser-toolbar-menu-manage-extensions = 
+    .label = Eklentileri yönet…
+    .accesskey = Y
+zen-browser-toolbar-menu-show-full-url = 
+    .label = Tam URL'yi göster
+    .accesskey = G
+zen-browser-toolbar-menu-hide-full-url = 
+    .label = Tam URL'yi gizle
+    .accesskey = T
 zen-browser-toolbar-console = 
     .tooltiptext = Web Konsolunu aç
 zen-browser-toolbar-network = 
@@ -154,6 +196,10 @@ zen-site-data-setting-developer-mode = Geliştirici modu
 
 zen-site-data-panel-feature-callout-title = Eklentiler, izinler ve daha fazlası için yeni bir alan
 zen-site-data-panel-feature-callout-subtitle = Site ayarlarını yönetmek, güvenlik bilgilerini görüntülemek, uzantılara erişmek ve yaygın işlemleri gerçekleştirmek için simgeye tıklayın.
+zen-developer-mode-callout-title = Bu site için Geliştirici Modu açık
+zen-developer-mode-callout-subtitle = Yerel siteler bu araç çubuğunu alır. İstediğiniz site için bunu site bilgi panelinden kapatabilirsiniz.
+zen-developer-mode-callout-disable = Bu site için kapat
+zen-developer-mode-callout-keep = Açık tut
 zen-open-link-in-glance = 
     .label = Bağlantıyı hızlı görünümde aç
     .accesskey = G
